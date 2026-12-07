@@ -1,8 +1,10 @@
 # Coastline Cup — Ember Coast Rovers vs Tidepool United
 
-[![make.fun bounty](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/moraclem/best-soccer-game-20261207-1600-makefun/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/moraclem/best-soccer-game-20261207-1600-makefun/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
-A complete, original 2D soccer game built for the [make.fun bounty](https://make.fun/bounty/best-soccer-game-20261207-1600): **Make the best soccer game**.
+A complete, original 2D soccer game built for the [make.fun bounty](https://make.fun/bounty/best-soccer-game-20261207-1600): **Make the best soccer game**. Play a full 2:30 five-a-side match — score more than the other side before the whistle. The badges above link to the live bounty page, the current leaderboard rank, and the prize for this entry.
 
 ## The game
 
