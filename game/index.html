@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Coastline Cup — a complete original 2D soccer game: Ember Coast Rovers vs Tidepool United. Pass, sprint, shoot, and win the cup before full time.">
+<title>Coastline Cup — Ember Coast Rovers vs Tidepool United</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <header id="topbar">
+    <div class="brand">⚽ COASTLINE CUP</div>
+    <div class="hint">Move <b>WASD / Arrows</b> · <b>Space</b> pass · <b>Shift</b> sprint · <b>K</b> or <b>click</b> shoot · <b>R</b> restart</div>
+  </header>
+  <div id="stage">
+    <canvas id="pitch" width="960" height="600"></canvas>
+    <div id="banner" class="hidden"></div>
+    <div id="overlay" class="hidden"></div>
+  </div>
+  <footer id="feedbar"><span id="feed">Welcome to the Coastline Cup — kick off when ready.</span></footer>
+</div>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>

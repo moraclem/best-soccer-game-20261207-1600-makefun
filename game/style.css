@@ -1,0 +1,47 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0c1f16; }
+body {
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  color: #eaf6ee;
+  display: flex; justify-content: center;
+}
+#wrap { width: 1000px; max-width: 100vw; padding: 10px 12px 16px; }
+#topbar {
+  display: flex; justify-content: space-between; align-items: baseline;
+  gap: 12px; padding: 2px 4px 8px;
+}
+.brand { font-size: 20px; font-weight: 800; letter-spacing: 2px; color: #ffd166; }
+.hint { font-size: 12px; color: #b9d6c2; }
+.hint b { color: #fff; }
+#stage { position: relative; width: 960px; max-width: 100%; margin: 0 auto; }
+canvas#pitch {
+  display: block; width: 100%; height: auto;
+  border: 3px solid #123524; border-radius: 10px;
+  background: #1d7a3d; box-shadow: 0 8px 30px rgba(0,0,0,.45);
+}
+#banner {
+  position: absolute; left: 50%; top: 34%; transform: translate(-50%, -50%);
+  font-size: 54px; font-weight: 900; letter-spacing: 4px; color: #fff;
+  text-shadow: 0 4px 0 #b3541e, 0 8px 22px rgba(0,0,0,.6);
+  pointer-events: none; text-align: center;
+}
+#banner small { display: block; font-size: 20px; letter-spacing: 2px; color: #ffd166; text-shadow: 0 2px 0 #7a3a10; }
+#overlay {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 10px;
+  background: rgba(6, 26, 16, .82); border-radius: 10px; text-align: center;
+}
+#overlay h1 { margin: 0; font-size: 40px; letter-spacing: 3px; color: #ffd166; }
+#overlay p { margin: 0; font-size: 17px; color: #eaf6ee; max-width: 560px; line-height: 1.5; }
+#overlay .big { font-size: 64px; font-weight: 900; }
+#overlay button {
+  margin-top: 8px; font-size: 18px; font-weight: 700; cursor: pointer;
+  padding: 10px 26px; border: 0; border-radius: 8px;
+  background: #ffd166; color: #3a2503;
+}
+#overlay button:hover { background: #ffdf8a; }
+.hidden { display: none !important; }
+#feedbar {
+  margin-top: 8px; padding: 8px 12px; border-radius: 8px;
+  background: #123524; font-size: 14px; color: #cfe8d6;
+}
